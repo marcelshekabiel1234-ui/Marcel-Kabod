@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">BlowUp</string>
+    <string name="tagline">Studio Zoom 9:16</string>
+    <string name="action_import_media">Médias</string>
+    <string name="action_export">Exporter</string>
+    <string name="action_share_tiktok">Partager sur TikTok</string>
+    <string name="action_safe_zone">Zone sûre TikTok</string>
+    <string name="tab_presets">Effets</string>
+    <string name="tab_optics">Optique</string>
+    <string name="tab_film">35mm</string>
+    <string name="tab_transitions">Coupes</string>
+    <string name="hint_tap_target">Touchez ou glissez pour cibler le zoom</string>
+    <string name="export_title">Exportation 9:16 TikTok</string>
+    <string name="export_success">Vidéo MP4 enregistrée dans votre galerie</string>
+    <string name="export_cancel">Fermer</string>
+</resources>
